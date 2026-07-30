@@ -1,0 +1,9 @@
+# SPDX-FileCopyrightText: 2018 - 2026 DCO App Contributors
+# SPDX-License-Identifier: ISC
+
+*.pem
+.DS_Store
+.env
+coverage
+node_modules
+npm-debug.log
